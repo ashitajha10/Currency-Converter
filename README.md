@@ -2,7 +2,6 @@
 
 <div align="center">
 
-![Hero Preview](preview.png)
 
 A sophisticated, modern, and highly interactive Currency Converter web application featuring a premium **Glassmorphism** design. Built with vanilla JavaScript and styled with advanced CSS techniques to provide a seamless user experience.
 
@@ -51,11 +50,6 @@ A sophisticated, modern, and highly interactive Currency Converter web applicati
 3. **Open the application**:
    Simply open `index.html` in your preferred web browser.
 
-## 📸 Interface Preview
-
-<div align="center">
-  <img src="preview.png" alt="Currency Converter Desktop View" width="800px" />
-</div>
 
 ## 🤝 Connect with Me
 
