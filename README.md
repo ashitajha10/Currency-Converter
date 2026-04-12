@@ -1,18 +1,30 @@
 # 💱 Currency Converter
 
+<div align="center">
+
+![Hero Preview](preview.png)
+
 A sophisticated, modern, and highly interactive Currency Converter web application featuring a premium **Glassmorphism** design. Built with vanilla JavaScript and styled with advanced CSS techniques to provide a seamless user experience.
 
-![Project Preview](https://img.shields.io/badge/Design-Glassmorphism-blueviolet?style=for-the-badge)
-![Tech Stack](https://img.shields.io/badge/Tech-HTML5_|_CSS3_|_JS-orange?style=for-the-badge)
+[![GitHub license](https://img.shields.io/github/license/ashitajha10/Currency-Converter?style=for-the-badge&color=8B5CF6)](https://github.com/ashitajha10/Currency-Converter/blob/main/LICENSE)
+[![GitHub stars](https://img.shields.io/github/stars/ashitajha10/Currency-Converter?style=for-the-badge&color=EC4899)](https://github.com/ashitajha10/Currency-Converter/stargazers)
+[![GitHub issues](https://img.shields.io/github/issues/ashitajha10/Currency-Converter?style=for-the-badge&color=3B82F6)](https://github.com/ashitajha10/Currency-Converter/issues)
+[![Tech Stack](https://img.shields.io/badge/Tech-HTML5_|_CSS3_|_JS-F59E0B?style=for-the-badge)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
+
+[Live Demo](https://ashitajha10.github.io/Currency-Converter/) | [Report Bug](https://github.com/ashitajha10/Currency-Converter/issues) | [Request Feature](https://github.com/ashitajha10/Currency-Converter/issues)
+
+</div>
+
+---
 
 ## ✨ Features
 
-- **Real-time Conversion**: Fetch live exchange rates for various global currencies.
-- **Premium Glassmorphism UI**: A stunning visual interface with ambient background blobs, backdrop filters, and subtle micro-animations.
-- **Dynamic Flag Integration**: Automatically updates country flags based on selected currencies using `FlagsAPI`.
-- **Currency Swap**: Quickly swap between 'From' and 'To' currencies with a smooth rotation animation.
-- **Fully Responsive**: Optimized for all screen sizes, from high-resolution monitors to mobile devices.
-- **Interactive Connect Footer**: Direct links to social profiles (LinkedIn, GitHub) and a quick Gmail compose shortcut.
+- ⚡ **Real-time Conversion**: Fetch live exchange rates for various global currencies instantly.
+- 🎨 **Premium Glassmorphism UI**: A stunning visual interface with ambient background blobs, backdrop filters, and subtle micro-animations.
+- 🏳️ **Dynamic Flag Integration**: Automatically updates country flags based on selected currencies using `FlagsAPI`.
+- 🔄 **Currency Swap**: Quickly swap between 'From' and 'To' currencies with a smooth rotation animation.
+- 📱 **Fully Responsive**: Optimized for all screen sizes, from high-resolution monitors to mobile devices.
+- 🔗 **Interactive Connect Footer**: Direct links to social profiles and a quick Gmail compose shortcut.
 
 ## 🚀 Tech Stack
 
@@ -39,20 +51,22 @@ A sophisticated, modern, and highly interactive Currency Converter web applicati
 3. **Open the application**:
    Simply open `index.html` in your preferred web browser.
 
-## 📸 Screenshots
+## 📸 Interface Preview
 
-| Desktop View | Mobile View |
-| :--- | :--- |
-| ![Desktop View](https://via.placeholder.com/600x400/0f172a/f8fafc?text=Currency+Converter+Desktop) | ![Mobile View](https://via.placeholder.com/300x600/0f172a/f8fafc?text=Currency+Converter+Mobile) |
+<div align="center">
+  <img src="preview.png" alt="Currency Converter Desktop View" width="800px" />
+</div>
 
 ## 🤝 Connect with Me
 
-Feel free to reach out for collaborations or just a friendly tech chat!
+<div align="center">
 
-- **GitHub**: [ashitajha10](https://github.com/ashitajha10)
-- **LinkedIn**: [Ashita Jha](https://www.linkedin.com/in/ashitajha/)
-- **Email**: [ashitajha691@gmail.com](mailto:ashitajha691@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ashitajha/)
+[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ashitajha10)
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ashitajha691@gmail.com)
+
+</div>
 
 ---
 
-Developed with ❤️ by **Ashita Jha**
+<p align="center"> Developed with ❤️ by <b>Ashita Jha</b> </p>
